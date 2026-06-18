@@ -1,0 +1,58 @@
+{
+  "users": [
+    {
+      "email": "jacquin@bolos.com",
+      "senha": "1234"
+    }
+  ],
+  "produtos": [
+    {
+      "id": "f5r1",
+      "nome": "Camiseta A",
+      "descricao": "Camiseta confortável e versátil, feita com tecido macio e ótimo caimento. Ideal para o dia a dia.",
+      "preco": 55,
+      "categorias": [
+        "camisetas"
+      ],
+      "imagens": [
+        "3458546845741.png"
+      ]
+    },
+    {
+      "nome": "Calça",
+      "categorias": [
+        "calcas"
+      ],
+      "descricao": "Inserir descrição da calça.",
+      "imagens": [
+        ""
+      ],
+      "id": "a38h",
+      "preco": 59.99
+    },
+    {
+      "nome": "Boné",
+      "categorias": [
+        "bones"
+      ],
+      "descricao": "Inserir descrição do boné.",
+      "imagens": [
+        "4791205837462.png"
+      ],
+      "id": "bb85",
+      "preco": 39.99
+    },
+    {
+      "nome": "Camiseta B",
+      "categorias": [
+        "camisetas"
+      ],
+      "descricao": "",
+      "imagens": [
+        "6502837192043.png"
+      ],
+      "id": "a77q",
+      "preco": 45.5
+    }
+  ]
+}

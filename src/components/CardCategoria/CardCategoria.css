@@ -1,0 +1,53 @@
+.card_categoria {
+    margin: 50px 20px;
+    max-width: 300px;
+    text-decoration: none;
+    color: #ffffff;
+    position: relative;
+
+    border-radius: 25px;
+    padding: 0px 0px 0px 0px;
+    font-size: 20px;
+    box-shadow: 0 0 40px 2px #00000075;
+    gap: 2rem;
+}
+
+.card_cacau {
+    background: #4F4F4F;
+}
+
+.plusPosition {
+    position: absolute;
+    right: .5rem;
+    top: .5rem;
+}
+
+.h2Positiion {
+    bottom: 0px !important;
+    text-align: center;
+    color: white;
+    margin-top: 1rem;
+}
+
+.card_cerimonias {
+    background: #4F4F4F;
+}
+
+.card_morango {
+    background: #4F4F4F;
+}
+
+.card_categoria svg:first-child {
+    width: 26px;
+    align-self: flex-end;
+}
+
+.svg_cacau {
+    width: 100%;
+    border-radius: 1rem 1rem 0 0;
+}
+
+.svg_principal {
+    width: 100%;
+    border-radius: 1rem 1rem 0 0;
+}

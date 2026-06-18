@@ -1,0 +1,114 @@
+/* HEADER */
+header {
+    background-color: var(--corPrincipal);
+    /* height: 80px; */
+    display: flex;
+}
+
+.container_geral {
+    width: 90%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.container_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.me-auto {
+    display: flex;
+    width: 100%;
+    /* background-color: blue; */
+    justify-content: space-between;
+    align-items: center;
+}
+
+.icone_home {
+    width: 50px;
+    cursor: pointer;
+    color: white;
+}
+
+.logo_container {
+    text-decoration: none;
+    color: inherit;
+}
+
+.logo_header {
+    font-size: 2rem;
+    cursor: pointer;
+    color: white;
+
+}
+
+.busca {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+}
+
+.busca svg {
+    width: 26px;
+    position: absolute;
+    top: 5px;
+    left: 10px;
+}
+
+.input-pesquisa {
+    height: 36px;
+    width: 100%;
+    border-radius: 10px;
+    padding-left: 40px;
+}
+
+.botoes_direita {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: .5rem;
+}
+
+.add {
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.logoutIcon {
+    color: #FFFFFF;
+    cursor: pointer;
+    background-color: var(--corPrincipal);
+}
+
+.botoes {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+.botoes span {
+    background-color: #4F4F4F;
+    font-size: .7rem;
+    text-align: center;
+    text-decoration: none;
+}
+
+@media screen and (max-width: 768px) {
+    .me-auto {
+        align-items: end;
+    }
+
+    .logo_container {
+        margin: .5rem 0 .5rem 0;
+    }
+
+    .icone_home {
+        margin-bottom: 5px;
+    }
+
+    .botoes_direita {
+        margin-bottom: 1rem;
+    }
+}

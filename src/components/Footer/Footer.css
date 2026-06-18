@@ -1,0 +1,26 @@
+/* RODAPE */
+footer {
+  width: 100%;
+  height: 60px;
+  background-color: #4F4F4F;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  bottom: 0px;
+}
+
+footer p {
+  font-family: "Bebas Neue", sans-serif;
+  text-align: center;
+  color: white;
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+@media screen and (max-width: 768px){
+  footer{
+    position: unset;
+    bottom: none;
+  }
+}
